@@ -2,14 +2,6 @@
 
 **PI-SFL** is a two-view RGB framework for food-volume estimation. It uses geometric measurements extracted from segmentation masks to construct an approximate volume anchor and learns a shape-related correction to account for the discrepancy between projected geometry and physical volume. The framework is designed to operate without depth sensing or explicit point-cloud reconstruction.
 
-## Research overview
-
-For an object observed from two RGB views, the geometric anchor is formed from segmentation-derived measurements. The shape-related correction is expressed in logarithmic form,
-
-\[ z = \log(V/P), \qquad \hat V = P\exp(\hat z), \]
-
-where \(P\) denotes the geometric anchor, \(V\) the reference volume, and \(\hat z\) the estimated log-shape-factor correction.
-
 ## Repository contents
 
 ```text

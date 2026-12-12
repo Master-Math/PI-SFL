@@ -1,3 +1,4 @@
+
 # PI-SFL: Physics-Informed Shape Factor Learning
 
 **PI-SFL** is a two-view RGB framework for food-volume estimation. It uses geometric measurements extracted from segmentation masks to construct an approximate volume anchor and learns a shape-related correction to account for the discrepancy between projected geometry and physical volume. The framework is designed to operate without depth sensing or explicit point-cloud reconstruction.
@@ -72,7 +73,7 @@ The current manuscript reference values are collected in [`results/manuscript_re
 
 | Evaluation | MAE (cm³) | RMSE (cm³) | MAPE (%) | MedAPE (%) | R² |
 |---|---:|---:|---:|---:|---:|
-| MetaFood3D | 66.566 ± 7.997 | 141.718 ± 37.364 | 56.692 ± 31.897 | 23.465 ± 3.013 | 0.717 ± 0.076 |
+| MetaFood3D | 66.566 ± 7.997 | 141.57 ± 38.23 | 56.33 ± 31.82 | 23.16 ± 2.71 | 0.717 ± 0.082 |
 | 3DPotatoTwin | 12.01 ± 3.65 | 19.12 ± 8.08 | 8.55 ± 3.04 | 5.97 ± 1.05 | 0.930 ± 0.037 |
 
 ## Citation and data

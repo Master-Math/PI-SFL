@@ -1,17 +1,21 @@
+
 dataset_or_analysis,configuration,metric,mean,sample_sd,unit
 MetaFood3D,PI-SFL (ours),MAE,66.566,7.997,cm3
-MetaFood3D,PI-SFL (ours),RMSE,141.718,37.364,cm3
-MetaFood3D,PI-SFL (ours),MAPE,56.692,31.897,%
-MetaFood3D,PI-SFL (ours),MedAPE,23.465,3.013,%
-MetaFood3D,PI-SFL (ours),R2,0.717,0.076,
+MetaFood3D,PI-SFL (ours),RMSE,141.57,38.23,cm3
+MetaFood3D,PI-SFL (ours),MAPE,56.33,31.82,%
+MetaFood3D,PI-SFL (ours),MedAPE,23.16,2.71,%
+MetaFood3D,PI-SFL (ours),R2,0.717,0.082,
 3DPotatoTwin,PI-SFL external validation,MAE,12.01,3.65,cm3
 3DPotatoTwin,PI-SFL external validation,RMSE,19.12,8.08,cm3
 3DPotatoTwin,PI-SFL external validation,MAPE,8.55,3.04,%
 3DPotatoTwin,PI-SFL external validation,MedAPE,5.97,1.05,%
-3DPotatoTwin,PI-SFL external validation,R2,0.93,0.037,
+3DPotatoTwin,PI-SFL external validation,R2,0.930,0.037,
 3DPotatoTwin,Matched RGB-D L/W/D baseline,MAE,22.52,5.75,cm3
+3DPotatoTwin,Matched RGB-D L/W/D baseline,RMSE,34.00,11.00,cm3
+3DPotatoTwin,Matched RGB-D L/W/D baseline,MAPE,16.29,4.37,%
+3DPotatoTwin,Matched RGB-D L/W/D baseline,MedAPE,11.16,0.87,%
 3DPotatoTwin,Matched RGB-D L/W/D baseline,R2,0.776,0.093,
-MetaFood3D component ablation,Raw shape-factor,MAE,88.036,37.73,cm3
+MetaFood3D component ablation,Raw shape-factor,MAE,88.036,37.730,cm3
 MetaFood3D component ablation,Raw shape-factor,RMSE,294.714,291.642,cm3
 MetaFood3D component ablation,Raw shape-factor,MAPE,78.986,54.611,%
 MetaFood3D component ablation,Raw shape-factor,MedAPE,25.888,2.998,%
@@ -22,12 +26,12 @@ MetaFood3D component ablation,Raw shape-factor + proxy,MAPE,79.534,54.009,%
 MetaFood3D component ablation,Raw shape-factor + proxy,MedAPE,25.971,2.534,%
 MetaFood3D component ablation,Raw shape-factor + proxy,R2,-1.024,3.516,
 MetaFood3D component ablation,PI-SFL (ours),MAE,66.566,7.997,cm3
-MetaFood3D component ablation,PI-SFL (ours),RMSE,141.718,37.364,cm3
-MetaFood3D component ablation,PI-SFL (ours),MAPE,56.692,31.897,%
-MetaFood3D component ablation,PI-SFL (ours),MedAPE,23.465,3.013,%
-MetaFood3D component ablation,PI-SFL (ours),R2,0.717,0.076,
-MetaFood3D component ablation,PI-SFL + proxy,MAE,65.9,7.475,cm3
+MetaFood3D component ablation,PI-SFL (ours),RMSE,141.57,38.23,cm3
+MetaFood3D component ablation,PI-SFL (ours),MAPE,56.33,31.82,%
+MetaFood3D component ablation,PI-SFL (ours),MedAPE,23.16,2.71,%
+MetaFood3D component ablation,PI-SFL (ours),R2,0.717,0.082,
+MetaFood3D component ablation,PI-SFL + proxy,MAE,65.900,7.475,cm3
 MetaFood3D component ablation,PI-SFL + proxy,RMSE,141.256,39.024,cm3
 MetaFood3D component ablation,PI-SFL + proxy,MAPE,57.208,32.851,%
 MetaFood3D component ablation,PI-SFL + proxy,MedAPE,23.551,3.188,%
-MetaFood3D component ablation,PI-SFL + proxy,R2,0.718,0.09,
+MetaFood3D component ablation,PI-SFL + proxy,R2,0.718,0.090,
